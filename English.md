@@ -3,7 +3,7 @@
 # Polygon Click Map Plugin  
 ![Plugin](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/polygonclickmap.svg "Plugin") ***Polygon Click Map*** makes it easy to create polygon from image in map.  
 
-The ***Polygon Click Map*** is a tool plugin that permit get a delimitation of area inside the image showed on map.  
+The ***Polygon Click Map*** is a tool plugin that permit get a delimitation of area inside the image on map.  
 The user clicking inside the region, and the tool create automatically the limit of region.  
 
 ## Dependences:  
