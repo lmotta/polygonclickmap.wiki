@@ -45,7 +45,7 @@ O usuário clicando dentro de uma região, a ferramenta cria automaticamente o l
   * Com o botão direito do mouse, pode mostrar ou ocultar as regiões.  
   ![Tool right](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/tool_right.gif "Tool right")  
 
-  * Keyboard keys:
+  * Teclas do teclado:
     * D: Deleta a última região.
     * U: Desfaz a última deleção.
     * F: Preenche os buracos dentro da região.  
