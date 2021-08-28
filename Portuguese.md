@@ -48,9 +48,11 @@ O usuário clicando dentro de uma região, a ferramenta cria automaticamente o l
   * Keyboard keys:
     * D: Deleta a última região.
     * U: Desfaz a última deleção.
-    * F: Preenche os buracos dentro das regiões.
+    * F: Preenche os buracos dentro da região.  
+![Key F](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/key_f.gif "Key F")
     * R: Remove todas as regiões.
-    * P: Poligonaliza as regions. * Criação dos polígonos.
+    * P: Poligonaliza as regions. * Criação dos polígonos.  
+![Key P](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/key_p.gif "Key P")
     * H: Ajuda, pressiona e mantenha pressionado para lêr..
     
 ## Doações são bem vindas.  
