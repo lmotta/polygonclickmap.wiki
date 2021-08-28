@@ -48,9 +48,11 @@ The user clicking inside the region, the tool create automatically the limit of 
   * Keyboard keys:
     * D: Delete the last region.
     * U: Undoing the last deletion.
-    * F: Fill holes inside the regions.
+    * F: Fill holes inside the region.
+![Key F](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/key_f.gif "Key F")
     * R: Remove all regions.
     * P: Poligonize regions. * Create the polygons.
+![Key P](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/key_p.gif "Key P")
     * H: Help,press and keep hold for reading.
     
 ## Donation is well come.  
