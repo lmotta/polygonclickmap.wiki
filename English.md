@@ -59,4 +59,4 @@ The user clicking inside the region, the tool create automatically the limit of 
     
 ## Donation is well come.  
 International (only PayPal)
-[<img src="https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/paypal.png">](https://www.paypal.com/donate?hosted_button_id=C28ATQWT4VTTQ) From Brazil ![Pix](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/pix.png "Pix") Key: motta.luiz@gmail
+[<img src="https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/paypal.png">](https://www.paypal.com/donate?hosted_button_id=C28ATQWT4VTTQ) From Brazil ![Pix](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/pix.png "Pix") Key: motta.luiz@gmail.com
