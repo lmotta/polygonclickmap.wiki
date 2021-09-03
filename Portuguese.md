@@ -13,7 +13,7 @@ O usuário clicando dentro de uma região, a ferramenta cria automaticamente o l
 
 * **Selecionar uma camada do tipo polígono editável para ativar a ferramenta:**  
 ![Polygon layer](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/polygon_editable.png "Polygon editable") ----------> ![Plugin active](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/plugin_active.png "Plugin activate")
-* **Setup:**  
+* **Configuração:**  
 ![Setup](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/setup.png "Setup")  ----------> ![Dialog setup](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/setup_dlg.png "Dialog setup")  
   * Campos:
     * Metadado:
