@@ -7,7 +7,7 @@ O ***Polygon Click Map*** é um plugin do tipo ferramenta que permite obter a de
 O usuário clicando dentro de uma região, a ferramenta cria automaticamente o limite da região.  
 
 ## Dependências:  
-* [SciPy](https://www.scipy.org/install.html) . O QGIS instala SciPy para o Mac e windows.  
+* [SciPy](https://www.scipy.org/install.html) para preenchimento de buracos. O QGIS instala SciPy para o Mac e windows.  
 
 ## Passos:
 
@@ -29,6 +29,8 @@ O usuário clicando dentro de uma região, a ferramenta cria automaticamente o l
       * O campo virtual com a expressão que calcula a área.
       * Selecionar o SCR projetado (unidade linear).
       * Cria o campo virtual se o grupo estiver selecionado.
+  * Região de crescimento usando pixeis na diagonal(8 pixeis):
+      * Se selecionado, irá utilizar os 8 pixeis vizinhos para o cálculo da região.
   * Adjuste de borda:
       * Se selecionado, irá ser ajustadas as bordas entre os polígonos após a poligonalizaçãop das regiões.
   ![Ajusts border](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/ajustborder.gif "Adjusts border")
@@ -53,7 +55,7 @@ O usuário clicando dentro de uma região, a ferramenta cria automaticamente o l
     * R: Remove todas as regiões.
     * P: Poligonaliza as regions. * Criação dos polígonos.  
 ![Key P](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources_wiki/key_p.gif "Key P")
-    * H: Ajuda, pressiona e mantenha pressionado para lêr..
+    * H: Ajuda.
     
 ## Doações são bem vindas.  
 Internacional (apenas PayPal)
