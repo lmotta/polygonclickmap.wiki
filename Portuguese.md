@@ -61,4 +61,4 @@ O usuário clicando dentro de uma região, a ferramenta cria automaticamente o l
 Internacional (apenas PayPal)
 [<img src="https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/paypal.png">](https://www.paypal.com/donate?hosted_button_id=C28ATQWT4VTTQ) No Brasil ![Pix](https://raw.githubusercontent.com/lmotta/polygonclickmap/main/resources/pix.png "Pix") Chave: motta.luiz@gmail.com
 
-## <span style="color:blue">*Agradeço aos doadores. Vocês são os melhores!*</span>
+<span style="color:blue">*Agradeço aos doadores. Vocês são os melhores!*</span>
